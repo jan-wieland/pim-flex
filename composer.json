@@ -1,0 +1,22 @@
+{
+  "name": "jan-wieland/pim-flex",
+  "description": "Pimcore Area Bricks Bundle",
+  "type": "pimcore-bundle",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "pimcore/pimcore": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "JanWieland\\PimFlex\\": "src/"
+    }
+  },
+  "extra": {
+    "pimcore": {
+      "bundles": [
+        "JanWieland\\PimFlex\\PimFlexBundle"
+      ]
+    }
+  }
+}
